@@ -163,7 +163,7 @@ Bar-Gera, H. & Boyce, D. (2003), Origin-based algorithms for combined travel for
    (1) different path-based SUE models associated with different underlying discrete choice models
    (as well as hybrid models), and (2) different route choice set generation algorithms on the route choice
    probabilities and equilibrium link flows. For additional information, contact [Ugur Arikan](ugur_arikan@sutd.edu.sg)
-  - [TrafficAssignment.jl](https://github.com/chkwon/TrafficAssignment.jl) is an open-source, [Julia](http://www.julialang.org) package that implements some traffic assignment algorithms. It also loads the transportation network test problem data in vector/matrix forms. The packages is maintained by [Changhyun Kwon](http://www.chkwon.net).
+  - [TrafficAssignment.jl](https://github.com/gdalle/TrafficAssignment.jl) is an open-source [Julia](http://www.julialang.org) package that implements some traffic assignment algorithms based on [FrankWolfe.jl](https://github.com/ZIB-IOL/FrankWolfe.jl). It also loads the transportation network test problem data in vector/matrix forms. The packages was created by [Changhyun Kwon](http://www.chkwon.net) and is now maintained by [Guillaume Dalle](https://gdalle.github.io/).
   - [DTALite-S](https://github.com/xzhou99/DTALite-S) - Simplified Version of DTALite for Education and Research
   - [NeXTA](https://code.google.com/archive/p/nexta/) open-source GUI for visualizing static/dynamic traffic assignment results
   - [Transit Network Design Instances](https://github.com/RenatoArbex/TransitNetworkDesign) - transit network design instances for research repository
